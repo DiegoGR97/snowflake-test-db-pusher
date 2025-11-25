@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": 101,
+    "product_name": "Sourdough Loaf",
+    "category": "Bread",
+    "price": 6.5,
+    "is_gluten_free": false
+  },
+  {
+    "product_id": 102,
+    "product_name": "Almond Croissant",
+    "category": "Pastry",
+    "price": 4.25,
+    "is_gluten_free": false
+  },
+  {
+    "product_id": 103,
+    "product_name": "Lemon Tart",
+    "category": "Dessert",
+    "price": 5.75,
+    "is_gluten_free": false
+  },
+  {
+    "product_id": 104,
+    "product_name": "Quinoa Muffin",
+    "category": "Pastry",
+    "price": 3.9,
+    "is_gluten_free": true
+  },
+  {
+    "product_id": 105,
+    "product_name": "Chocolate Babka",
+    "category": "Bread",
+    "price": 7.25,
+    "is_gluten_free": false
+  }
+]

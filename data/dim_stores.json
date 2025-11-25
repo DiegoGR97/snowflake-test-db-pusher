@@ -1,0 +1,23 @@
+[
+  {
+    "store_id": 301,
+    "store_name": "Mission Bakery",
+    "opened_at": "2018-03-01",
+    "city": "San Francisco",
+    "square_feet": 2200
+  },
+  {
+    "store_id": 302,
+    "store_name": "Oak Town Breads",
+    "opened_at": "2020-07-15",
+    "city": "Oakland",
+    "square_feet": 1800
+  },
+  {
+    "store_id": 303,
+    "store_name": "South Bay Sweets",
+    "opened_at": "2019-10-10",
+    "city": "San Jose",
+    "square_feet": 2000
+  }
+]

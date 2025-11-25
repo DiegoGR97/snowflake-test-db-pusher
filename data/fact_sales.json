@@ -1,0 +1,52 @@
+[
+  {
+    "sale_id": 5001,
+    "sale_date": "2024-09-01",
+    "store_id": 301,
+    "customer_id": 1,
+    "product_id": 101,
+    "quantity": 2,
+    "unit_price": 6.5,
+    "payment_method": "CARD"
+  },
+  {
+    "sale_id": 5002,
+    "sale_date": "2024-09-02",
+    "store_id": 302,
+    "customer_id": 3,
+    "product_id": 102,
+    "quantity": 3,
+    "unit_price": 4.25,
+    "payment_method": "CARD"
+  },
+  {
+    "sale_id": 5003,
+    "sale_date": "2024-09-02",
+    "store_id": 301,
+    "customer_id": 2,
+    "product_id": 104,
+    "quantity": 4,
+    "unit_price": 3.9,
+    "payment_method": "CASH"
+  },
+  {
+    "sale_id": 5004,
+    "sale_date": "2024-09-03",
+    "store_id": 303,
+    "customer_id": 5,
+    "product_id": 103,
+    "quantity": 1,
+    "unit_price": 5.75,
+    "payment_method": "CARD"
+  },
+  {
+    "sale_id": 5005,
+    "sale_date": "2024-09-04",
+    "store_id": 302,
+    "customer_id": 4,
+    "product_id": 105,
+    "quantity": 2,
+    "unit_price": 7.25,
+    "payment_method": "CARD"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "strategy-test-snowflake",
+  "version": "1.0.0",
+  "description": "Bakery warehouse schema loader for Snowflake",
+  "main": "dist/index.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "start": "ts-node src/index.ts",
+    "lint": "tsc --noEmit --project tsconfig.json"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "snowflake-sdk": "^1.11.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

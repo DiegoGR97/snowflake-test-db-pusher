@@ -1,0 +1,26 @@
+[
+  {
+    "supplier_id": 201,
+    "supplier_name": "Golden Grain Mills",
+    "lead_time_days": 3,
+    "state": "CA"
+  },
+  {
+    "supplier_id": 202,
+    "supplier_name": "Coastal Dairy",
+    "lead_time_days": 2,
+    "state": "CA"
+  },
+  {
+    "supplier_id": 203,
+    "supplier_name": "Valley Farms Eggs",
+    "lead_time_days": 1,
+    "state": "CA"
+  },
+  {
+    "supplier_id": 204,
+    "supplier_name": "Seaside Chocolatiers",
+    "lead_time_days": 4,
+    "state": "OR"
+  }
+]

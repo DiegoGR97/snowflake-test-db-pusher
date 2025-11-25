@@ -1,0 +1,37 @@
+[
+  {
+    "customer_id": 1,
+    "customer_name": "Ava Castillo",
+    "loyalty_tier": "GOLD",
+    "city": "San Francisco",
+    "joined_at": "2021-04-15"
+  },
+  {
+    "customer_id": 2,
+    "customer_name": "Noah Patel",
+    "loyalty_tier": "SILVER",
+    "city": "Oakland",
+    "joined_at": "2022-01-12"
+  },
+  {
+    "customer_id": 3,
+    "customer_name": "Mila Thompson",
+    "loyalty_tier": "BRONZE",
+    "city": "San Jose",
+    "joined_at": "2020-08-01"
+  },
+  {
+    "customer_id": 4,
+    "customer_name": "Lucas Fernandez",
+    "loyalty_tier": "GOLD",
+    "city": "Berkeley",
+    "joined_at": "2019-11-23"
+  },
+  {
+    "customer_id": 5,
+    "customer_name": "Isla Nguyen",
+    "loyalty_tier": "SILVER",
+    "city": "Palo Alto",
+    "joined_at": "2023-05-03"
+  }
+]
